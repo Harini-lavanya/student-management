@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Student Management System</h1>
+        <div class="form-box">
+            <h2>Add Student</h2>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Student Name" >
+            <input
+                type="number"
+                id="age"
+                placeholder="Enter Age" >
+            <input
+                type="text"
+                id="department"
+                placeholder="Enter Department" >
+            <button onclick="addStudent()">
+                Add Student
+            </button>
+        </div>
+        <div class="list-box">
+            <h2>Student List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Department</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="studentList">
+                    <!-- Students will appear here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
